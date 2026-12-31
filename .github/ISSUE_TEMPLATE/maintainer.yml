@@ -1,0 +1,52 @@
+name: Maintainer adoption
+description: Offer to maintain or adopt responsibility for a repository in this organization.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose taking on maintenance responsibility for a repository in opendal-contrib. Opening this issue does not grant write access or ownership; current maintainers and organization administrators must agree explicitly.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Which repository do you want to maintain?
+      placeholder: owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: Experience with the project
+      description: Describe how you use the project, your contributions so far, and any relevant domain experience.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Maintenance scope
+      description: What do you propose to maintain, such as triage, reviews, tests and CI, documentation, a specific component, or releases within the repository's process?
+    validations:
+      required: true
+  - type: textarea
+    id: availability
+    attributes:
+      label: Availability and cadence
+      description: How do you plan to respond to issues and pull requests and keep CI healthy?
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: Support needed
+      description: Describe any access, context, or coordination you need from the current maintainers.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I understand that maintainer access is granted only with explicit agreement and follows the repository's and organization's processes.
+          required: true
+        - label: I agree to follow this organization's [Code of Conduct](https://github.com/opendal-contrib/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true

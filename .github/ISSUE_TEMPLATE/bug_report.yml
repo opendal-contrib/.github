@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem in a repository in this organization.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not include credentials, secrets, or vulnerability details in this public issue.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What went wrong, and what did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest example or sequence that shows the problem.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment
+      description: Include the package version, OpenDAL version if relevant, OS, runtime, and service version.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or additional context
+      description: Add relevant logs or code. Remove credentials, tokens, and private data first.
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for a duplicate report.
+          required: true
+        - label: I agree to follow this organization's [Code of Conduct](https://github.com/opendal-contrib/.github/blob/main/CODE_OF_CONDUCT.md).
+          required: true
