@@ -23,6 +23,6 @@ This Code of Conduct applies to all spaces managed by the opendal-contrib organi
 
 ## Reporting and enforcement
 
-If you experience or witness unacceptable behavior, avoid escalating it in public. You can report issues, pull requests, comments, or discussions to repository maintainers using GitHub's **Report content** option, or report abuse to GitHub Support at <https://support.github.com/contact/report-abuse>.
+If you experience or witness unacceptable behavior, avoid escalating it in public. On issues, pull requests, comments, and discussions, GitHub's **Report content** option may offer **Report to repository admins** where available; use it when offered. If **Report to repository admins** is not available, or for behavior outside reportable content, report abuse to GitHub Support at <https://support.github.com/contact/report-abuse>.
 
 Maintainers are responsible for reviewing reports related to their repositories and may remove, edit, or reject contributions and may temporarily or permanently restrict participation when behavior violates this Code. Reports will be handled as confidentially as practical. A maintainer who is involved in an incident should step back from handling that report.

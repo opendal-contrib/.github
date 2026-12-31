@@ -41,8 +41,9 @@ body:
     id: checks
     attributes:
       label: Checks
+      description: See the [Code of Conduct](https://github.com/opendal-contrib/.github/blob/main/CODE_OF_CONDUCT.md).
       options:
         - label: I searched existing issues for a duplicate report.
           required: true
-        - label: I agree to follow this organization's [Code of Conduct](https://github.com/opendal-contrib/.github/blob/main/CODE_OF_CONDUCT.md).
+        - label: I agree to follow this organization's Code of Conduct.
           required: true

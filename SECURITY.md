@@ -7,10 +7,10 @@ Do not disclose security vulnerabilities publicly. Do not open public issues, pu
 To report a vulnerability privately:
 
 1. Open the affected repository on GitHub.
-2. Go to the **Security** tab.
-3. Select **Report a vulnerability** and submit the report through GitHub's private vulnerability reporting form.
+2. Go to the **Security and quality** tab.
+3. Select **Report a vulnerability** and submit the advisory form.
 
-Include the affected version, environment, reproduction steps or proof of concept, and impact where possible. Reports submitted through this form are visible only to the repository's maintainers through GitHub's private reporting and advisory workflow.
+Include the affected version, environment, reproduction steps or proof of concept, and impact where possible. GitHub notifies the repository maintainers and handles the report through its private vulnerability reporting and repository security advisory workflow. The reporter is added as a collaborator and credited on the proposed advisory.
 
 If the **Report a vulnerability** option is not available for the repository, do not disclose the vulnerability publicly.
 
